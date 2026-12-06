@@ -53,14 +53,14 @@ docker compose exec wireguard wg-conf fred-laptop   # copy into a .conf file
 
 ## Tags
 
-Images are published to Docker Hub (`bfren/wireguard`) and Quay.io (`quay.io/bfren/wireguard`) for `linux/amd64`, `linux/arm/v7` and `linux/arm64`, with `wireguard-tools` 1.0.20260223 on Alpine 3.24.
+Images are published to Docker Hub (`bfren/wireguard`) and Quay.io (`quay.io/bfren/wireguard`) for `linux/amd64`, `linux/arm/v7` and `linux/arm64`, with `wireguard-tools` 1.0.20260223 on Alpine 3.25.
 
 | Tag                          | Example                 | Use when                                    |
 | ---------------------------- | ----------------------- | ------------------------------------------- |
 | `latest`                     |                         | You always want the newest image            |
 | `MAJOR`                      | `5`                     | You want updates, but not breaking changes  |
 | `MINOR`                      | `5.0`                   | You want fixes only - **recommended**       |
-| `VERSION`                    | `5.0.4`                 | You want to pin this image exactly          |
+| `VERSION`                    | `5.0.5`                 | You want to pin this image exactly          |
 | `wireguardX`, `wireguardX.Y` | `wireguard1.0`          | You want a `wireguard-tools` version        |
 | `wireguardX.Y.Z`             | `wireguard1.0.20260223` | You want an exact `wireguard-tools` release |
 
