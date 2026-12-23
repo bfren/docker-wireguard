@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.0.8] - 2026-12-23
+
+### Changed
+
+- Base image updated to `bfren/alpine-s6` [7.1.3](https://github.com/bfren/docker-alpine-s6/blob/v7.1.3/CHANGELOG.md),
+  which includes `tzdata`, so setting `BF_TZ` no longer needs network access when the container starts.
+  `wireguard-tools` stays on 1.0.20260223.
+
 ## [5.0.7] - 2026-12-21
 
 ### Changed
@@ -88,6 +96,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Peer keys and configurations in `/config/peers.d` can only be read by root. They were readable by everyone, so any
   user on the host could read a peer's private key from the bind mount. Existing files are fixed on the next start.
 
+[5.0.8]: https://github.com/bfren/docker-wireguard/compare/v5.0.7...v5.0.8
 [5.0.7]: https://github.com/bfren/docker-wireguard/compare/v5.0.6...v5.0.7
 [5.0.6]: https://github.com/bfren/docker-wireguard/compare/v5.0.5...v5.0.6
 [5.0.5]: https://github.com/bfren/docker-wireguard/compare/v5.0.4...v5.0.5
